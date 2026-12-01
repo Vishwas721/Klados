@@ -1,6 +1,9 @@
 # Personal settings and keys
 .env
 
+# Call lists and other exports (contain phone numbers)
+exports/
+
 # Runtime logs
 logs/
 
